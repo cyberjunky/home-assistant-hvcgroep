@@ -1,10 +1,12 @@
 {
   "domain": "hvcgroep",
   "name": "HVC Groep",
+  "categories": ["local_services"],
   "codeowners": [
     "@cyberjunky"
   ],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "dependencies": [],
   "documentation": "https://github.com/cyberjunky/home-assistant-hvcgroep",
   "integration_type": "service",
